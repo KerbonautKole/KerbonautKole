@@ -1,16 +1,15 @@
-## Hi there 👋
+##KerbonautKole
 
-<!--
-**KerbonautKole/KerbonautKole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#READABOUTME.md
 
-Here are some ideas to get you started:
+Like computers and space.
+SEM, Class of 2030*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#My Favorite Circles
+
+<hr>
+
+<img width="218" height="218" alt="Fairy_nb" src="https://github.com/user-attachments/assets/eec4b9dc-e77b-4798-b3ca-d895e3150f2b" />
+
+
+<small>* SEM stands for Supercool Extracool Megacool </small>
