@@ -21,4 +21,4 @@ SEM, Class of 2030*.
 
 
 
-<small>* SEM stands for Supercool Extracool Megacool</small>
+<sub>* SEM stands for Supercool Extracool Megacool</sub>
