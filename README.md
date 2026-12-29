@@ -6,6 +6,22 @@
 
 Like computers and space.
 
+## Languages
+### Real (in order of fluency)
+- English
+- Spanish
+- Japanese
+- Dutch
+### Code (in chronological order)
+- Make Art
+- Scratch
+- Python
+- HTML5
+- JavaScript (p5.js)
+- C++
+- Java
+- Brainfuck
+
 SEM, Class of 2030*.
 
 ## My Favorite Circles
@@ -31,10 +47,10 @@ Team SHUG's submission for the 2026-2027 BWSI Build a Cubesat Challenge. Check i
 Team SHUG's submission for the 2026-2027 NASA TechRise Challenge. No repo yet.
 
 ### St. Lucy's Home for Girls Raised by Wolves NES game
-A short puzzle game for the NES based on "St. Lucy's Home for Girls Raised by Wolves" by Karen Russell. Made for a school project
+A short puzzle game for the NES based on "St. Lucy's Home for Girls Raised by Wolves" by Karen Russell. Made for a school project. [KerbonautKole/St.-Lucy-NES-Game](https://github.com/KerbonautKole/St.-Lucy-NES-Game)
 
 ### Sunnexo Rhythm Game (WIP)
-A one-song rhythm game featuring "Netpunk" by Sunnexo. The code's done, I'm just too lazy to finish mapping the notes. Definitely not inspired by poly in any way shape or form.
+A one-song rhythm game featuring "Netpunk" by Sunnexo. The code's done, I'm just too lazy to finish mapping the notes. Definitely not inspired by poly in any way shape or form. [KerbonautKole/Sunnexo-Rhythm](https://github.com/KerbonautKole/Sunnexo-Rhythm)
 
 ## My Team: Suborbital Hardware Utilization Group (SHUG)
 Consists of my friends and I. The only thing we've completed so far is having matching profile pictures.
