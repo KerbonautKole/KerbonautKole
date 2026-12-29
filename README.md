@@ -8,11 +8,14 @@ SEM, Class of 2030*.
 Like computers and space. 
 
 ## Languages
-### Real (in order of fluency)
-- English
-- Spanish
-- Japanese
-- Dutch
+<details>
+  <summary>* ### Real (in order of fluency)</summary>
+  - English
+  - Spanish
+  - Japanese
+  - Dutch
+</details>
+
 ### Code (in chronological order)
 - Make Art
 - Scratch
