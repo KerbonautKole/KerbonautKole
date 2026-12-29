@@ -9,15 +9,15 @@ SEM, Class of 2030*.
 
 ## My Favorite Circles
 
-<img width="109" height="109" alt="Fairy, from ZZZ" src="https://github.com/user-attachments/assets/eec4b9dc-e77b-4798-b3ca-d895e3150f2b" />
-<img width="109" height="109" alt="Youkai, from ZZZ" src="https://github.com/user-attachments/assets/9d5ef55d-97b9-496a-9f6a-a798a4498ef0" />
-<img width="109" height="109" alt="Senketsu, from Kill la Kill" src="https://github.com/user-attachments/assets/99f6ebc7-a8c5-498d-86ad-ac8240b4d640" />
-<img width="109" height="109" alt="Alma, from Mecha-Ude" src="https://github.com/user-attachments/assets/702fd803-05ec-416a-b9b2-409a6e980ef4" />
-<img width="109" height="109" alt="Dakki, from The Orbital Children" src="https://github.com/user-attachments/assets/9b6264cd-9d34-4854-a747-45bd2d04763f" />
-<img width="109" height="109" alt="A Cherish Ball, from Pokemon" src="https://github.com/user-attachments/assets/43d5da81-1c69-4f86-8b72-a622fae50781" />
-<img width="109" height="109" alt="Eve, from Kerbal Space Program" src="https://github.com/user-attachments/assets/70b99193-489d-4999-9fdd-a8f74f154733" />
-<img width="109" height="109" alt="A directional pad, from the TI-84 Plus CE Python" src="https://github.com/user-attachments/assets/59d72d27-1689-4185-9847-d2cd830dfa02" />
-<img width="109" height="109" alt="The Hypno Ring, from Captain Underpants" src="https://github.com/user-attachments/assets/48dabe4f-a607-43d2-9876-5e4638183a65" />
+<img width="100" height="100" alt="Fairy, from ZZZ" src="https://github.com/user-attachments/assets/eec4b9dc-e77b-4798-b3ca-d895e3150f2b" />
+<img width="100" height="100" alt="Youkai, from ZZZ" src="https://github.com/user-attachments/assets/9d5ef55d-97b9-496a-9f6a-a798a4498ef0" />
+<img width="100" height="100" alt="Senketsu, from Kill la Kill" src="https://github.com/user-attachments/assets/99f6ebc7-a8c5-498d-86ad-ac8240b4d640" />
+<img width="100" height="100" alt="Alma, from Mecha-Ude" src="https://github.com/user-attachments/assets/702fd803-05ec-416a-b9b2-409a6e980ef4" />
+<img width="100" height="100" alt="Dakki, from The Orbital Children" src="https://github.com/user-attachments/assets/9b6264cd-9d34-4854-a747-45bd2d04763f" />
+<img width="100" height="100" alt="A Cherish Ball, from Pokemon" src="https://github.com/user-attachments/assets/43d5da81-1c69-4f86-8b72-a622fae50781" />
+<img width="100" height="100" alt="Eve, from Kerbal Space Program" src="https://github.com/user-attachments/assets/70b99193-489d-4999-9fdd-a8f74f154733" />
+<img width="100" height="100" alt="A directional pad, from the TI-84 Plus CE Python" src="https://github.com/user-attachments/assets/59d72d27-1689-4185-9847-d2cd830dfa02" />
+<img width="100" height="100" alt="The Hypno Ring, from Captain Underpants" src="https://github.com/user-attachments/assets/48dabe4f-a607-43d2-9876-5e4638183a65" />
 
 
 
