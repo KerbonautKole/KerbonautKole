@@ -1,5 +1,6 @@
 
 # KerbonautKole
+## 「ラルピングはぼくの日常ですね...」 -プラビン・ミシュラ
 
 ## READABOUTME.md
 
