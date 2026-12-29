@@ -9,7 +9,7 @@ Like computers and space.
 
 ## Languages
 <details>
-  <summary>* ### Real (in order of fluency)</summary>
+  <summary>Real (in order of fluency)</summary>
   
   - English
   - Spanish
@@ -17,16 +17,19 @@ Like computers and space.
   - Dutch
 </details>
 
-### Code (in chronological order)
-- Make Art
-- Scratch
-- Python
-- HTML5
-- JavaScript (p5.js)
-- C++
-- Java
-- Brainfuck
+<details>
+  <summary>Code (in chronological order)</summary>
 
+  - Make Art
+  - Scratch 
+  - Python
+  - HTML5
+  - JavaScript (p5.js)
+  - C++
+  - Java
+  - Brainfuck
+  
+</details>
 
 
 ## My Favorite Circles
