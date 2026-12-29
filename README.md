@@ -10,6 +10,7 @@ Like computers and space.
 ## Languages
 <details>
   <summary>* ### Real (in order of fluency)</summary>
+  
   - English
   - Spanish
   - Japanese
