@@ -9,16 +9,37 @@ SEM, Class of 2030*.
 
 ## My Favorite Circles
 
-<img width="109" height="109" alt="Fairy_nb" src="https://github.com/user-attachments/assets/eec4b9dc-e77b-4798-b3ca-d895e3150f2b" />
-<img width="109" height="109" alt="youkai" src="https://github.com/user-attachments/assets/9d5ef55d-97b9-496a-9f6a-a798a4498ef0" />
-<img width="109" height="109" alt="senketsu" src="https://github.com/user-attachments/assets/99f6ebc7-a8c5-498d-86ad-ac8240b4d640" />
-<img width="109" height="109" alt="alma" src="https://github.com/user-attachments/assets/702fd803-05ec-416a-b9b2-409a6e980ef4" />
-<img width="109" height="109" alt="dakki" src="https://github.com/user-attachments/assets/9b6264cd-9d34-4854-a747-45bd2d04763f" />
-<img width="109" height="109" alt="cherish" src="https://github.com/user-attachments/assets/43d5da81-1c69-4f86-8b72-a622fae50781" />
-<img width="109" height="109" alt="eve(1)" src="https://github.com/user-attachments/assets/70b99193-489d-4999-9fdd-a8f74f154733" />
-<img width="109" height="109" alt="84crop" src="https://github.com/user-attachments/assets/59d72d27-1689-4185-9847-d2cd830dfa02" />
+<img width="109" height="109" alt="Fairy, from ZZZ" src="https://github.com/user-attachments/assets/eec4b9dc-e77b-4798-b3ca-d895e3150f2b" />
+<img width="109" height="109" alt="Youkai, from ZZZ" src="https://github.com/user-attachments/assets/9d5ef55d-97b9-496a-9f6a-a798a4498ef0" />
+<img width="109" height="109" alt="Senketsu, from Kill la Kill" src="https://github.com/user-attachments/assets/99f6ebc7-a8c5-498d-86ad-ac8240b4d640" />
+<img width="109" height="109" alt="Alma, from Mecha-Ude" src="https://github.com/user-attachments/assets/702fd803-05ec-416a-b9b2-409a6e980ef4" />
+<img width="109" height="109" alt="Dakki, from The Orbital Children" src="https://github.com/user-attachments/assets/9b6264cd-9d34-4854-a747-45bd2d04763f" />
+<img width="109" height="109" alt="A Cherish Ball, from Pokemon" src="https://github.com/user-attachments/assets/43d5da81-1c69-4f86-8b72-a622fae50781" />
+<img width="109" height="109" alt="Eve, from Kerbal Space Program" src="https://github.com/user-attachments/assets/70b99193-489d-4999-9fdd-a8f74f154733" />
+<img width="109" height="109" alt="A directional pad, from the TI-84 Plus CE Python" src="https://github.com/user-attachments/assets/59d72d27-1689-4185-9847-d2cd830dfa02" />
+<img width="109" height="109" alt="The Hypno Ring, from Captain Underpants" src="https://github.com/user-attachments/assets/48dabe4f-a607-43d2-9876-5e4638183a65" />
 
 
+
+## My Projects
+
+### InoSat (WIP)
+Team SHUG's submission for the 2026-2027 BWSI Build a Cubesat Challenge. Check it out at [KerbonautKole/InoSat](https://github.com/KerbonautKole/InoSat)
+
+### DrosoSat
+Team SHUG's submission for the 2026-2027 NASA TechRise Challenge. No repo yet.
+
+### St. Lucy's Home for Girls Raised by Wolves NES game
+A short puzzle game for the NES based on "St. Lucy's Home for Girls Raised by Wolves" by Karen Russell. Made for a school project
+
+### Sunnexo Rhythm Game (WIP)
+A one-song rhythm game featuring "Netpunk" by Sunnexo. The code's done, I'm just too lazy to finish mapping the notes. Definitely not inspired by poly in any way shape or form.
+
+## My Team: Suborbital Hardware Utilization Group (SHUG)
+Consists of my friends and I. The only thing we've completed so far is having matching profile pictures.
+<div align="center">
+<img width="400" height="400" alt="MISHRA_YAN_VANDOLEN_HUDGINS-1" src="https://github.com/user-attachments/assets/4424c5c0-dc2d-419c-9e5b-b6f95a746beb" />
+</div>
 
 
 <sub>* SEM stands for Supercool Extracool Megacool</sub>
