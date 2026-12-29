@@ -1,10 +1,11 @@
 
 # KerbonautKole
+SEM, Class of 2030*.
 ## 「ラルピングはぼくの日常ですね...」 - プラビン・ミシュラ
 
 ## READABOUTME.md
 
-Like computers and space.
+Like computers and space. 
 
 ## Languages
 ### Real (in order of fluency)
@@ -22,7 +23,7 @@ Like computers and space.
 - Java
 - Brainfuck
 
-SEM, Class of 2030*.
+
 
 ## My Favorite Circles
 
@@ -59,4 +60,4 @@ Consists of my friends and I. The only thing we've completed so far is having ma
 </div>
 
 
-<sub>* SEM stands for Supercool Extracool Megacool</sub>
+<sub>* SEM stands for Supercool Extracool Megacool. P.S., There is a new rock by the water.</sub>
