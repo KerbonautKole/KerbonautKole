@@ -1,6 +1,9 @@
 
 # KerbonautKole
+
 SEM, Class of 2030*.
+Claude does nothing around here.
+
 ## 「ラルピングはぼくの日常ですね...」 - プラビン・ミシュラ
 
 ## READABOUTME.md
