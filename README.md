@@ -18,16 +18,18 @@ Like computers and space.
   - Spanish
   - Japanese
   - Dutch
+
 </details>
 
 <details>
   <summary>Code (in chronological order)</summary>
 
+  - Bash
   - Make Art
   - Scratch 
   - Python
   - HTML5
-  - JavaScript (p5.js)
+  - JavaScript (p5.js and to some extent TypeScript)
   - C++
   - Java
   - Brainfuck
@@ -50,6 +52,9 @@ Like computers and space.
 
 
 ## My Projects
+
+### blood-pact
+A beginner-level [anomalyco/blood](https://github.com/anomalyco/blood) package for simple data encryption. [KerbonautKole/blood-pact](https://github.com/KerbonautKole/blood-pact)
 
 ### InoSat (WIP)
 Team SHUG's submission for the 2026-2027 BWSI Build a Cubesat Challenge. Check it out at [KerbonautKole/InoSat](https://github.com/KerbonautKole/InoSat)
